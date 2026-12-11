@@ -1,5 +1,5 @@
 ---
-title: "Joel 2 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Joel 2"
 linkTitle: "2"
 description: "In this chapter: God's judgments. (1-14) . Exhortations to fasting and prayer; blessings promised. (15-27) . A promise of the Holy Spirit, and of future mercies. (28-32)."
 weight: 2
