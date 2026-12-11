@@ -1,5 +1,5 @@
 ---
-title: "Genesis 23 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Genesis 23"
 linkTitle: "23"
 description: "In this chapter: The death of Sarah, Abraham applies for a burying-place. (1–13). Sarah's burying-place. (14–20)."
 weight: 23

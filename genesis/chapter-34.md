@@ -1,5 +1,5 @@
 ---
-title: "Genesis 34 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Genesis 34"
 linkTitle: "34"
 description: "In this chapter: Dinah defiled by Shechem. (1–19). The Shechemites murdered by Simeon and Levi. (20–31)."
 weight: 34
