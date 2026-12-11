@@ -1,5 +1,5 @@
 ---
-title: "Nahum 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Nahum 3"
 linkTitle: "3"
 description: "In this chapter: The sins and judgments of Nineveh. (1–7). Its utter destruction. (8–19)."
 weight: 3
