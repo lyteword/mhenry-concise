@@ -1,5 +1,5 @@
 ---
-title: "Ecclesiastes 6 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ecclesiastes 6"
 linkTitle: "6"
 description: "In this chapter: The vanity of riches. Also of long life and flourishing families. (1-6). The little advantage any one has in outward things. (7-12)."
 weight: 6

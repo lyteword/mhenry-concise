@@ -1,5 +1,5 @@
 ---
-title: "Ecclesiastes 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ecclesiastes 3"
 linkTitle: "3"
 description: "In this chapter: The changes of human affairs. (1-10). The Divine counsels unchangeable. (11-15). The vanity of worldly power. (16-22)."
 weight: 3
