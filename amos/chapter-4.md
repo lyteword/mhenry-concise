@@ -1,5 +1,5 @@
 ---
-title: "Amos 4 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Amos 4"
 linkTitle: "4"
 description: "In this chapter: Israel is reproved. (1–5). Their impenitence shown. (6–13)."
 weight: 4

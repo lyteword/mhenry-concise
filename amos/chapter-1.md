@@ -1,4 +1,7 @@
 ---
+title: "Amos 1"
+linkTitle: "1"
+description: "Amos 1 (Matthew Henry Concise): Judgments against the Syrians, Philistines, Tyrians, Edomites, and Ammonites."
 weight: 1
 ---
 
