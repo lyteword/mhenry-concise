@@ -1,5 +1,5 @@
 ---
-title: "Romans 1 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Romans 1"
 linkTitle: "1"
 description: "In this chapter: The apostle's commission. (1–7). Prays for the saints at Rome, and expresses his desire to see them. (8–15). The gospel way of justification by faith, for Jews and Gentiles. (16, 17). The sins of the Gentiles set forth. (18–32)."
 weight: 1
