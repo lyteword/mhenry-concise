@@ -1,5 +1,5 @@
 ---
-title: "1 Samuel 12 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Samuel 12"
 linkTitle: "12"
 description: "In this chapter: Samuel testifies his integrity. (1–5). Samuel reproves the people. (6–15). Thunder sent in harvest time. (16–25)."
 weight: 12

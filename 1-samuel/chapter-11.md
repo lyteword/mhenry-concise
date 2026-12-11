@@ -1,5 +1,5 @@
 ---
-title: "1 Samuel 11 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Samuel 11"
 linkTitle: "11"
 description: "In this chapter: Jabesh-gilead delivered. (1–11). Saul confirmed in his kingdom. (12–15)."
 weight: 11

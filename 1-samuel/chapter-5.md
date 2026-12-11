@@ -1,5 +1,5 @@
 ---
-title: "1 Samuel 5 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Samuel 5"
 linkTitle: "5"
 description: "In this chapter: Dagon is broken before the ark. (1–5). The Philistine smitten. (6–12)."
 weight: 5
