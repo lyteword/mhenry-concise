@@ -1,7 +1,7 @@
 ---
-title: "Ezekiel 23 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ezekiel 23"
 linkTitle: "23"
-description: "In this chapter: "
+description: "In this chapter:"
 weight: 23
 ---
 

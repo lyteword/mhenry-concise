@@ -1,5 +1,5 @@
 ---
-title: "Ezekiel 45 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ezekiel 45"
 linkTitle: "45"
 description: "In this chapter: The Vision of the Temple. (1-25)."
 weight: 45
