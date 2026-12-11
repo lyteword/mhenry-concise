@@ -1,5 +1,5 @@
 ---
-title: "Luke 14 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Luke 14"
 linkTitle: "14"
 description: "In this chapter: Christ heals a man on the sabbath. (1–6). He teaches humility. (7–14). Parable of the great supper. (15–24). The necessity of consideration and self-denial. (25–35)."
 weight: 14

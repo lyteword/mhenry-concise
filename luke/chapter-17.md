@@ -1,5 +1,5 @@
 ---
-title: "Luke 17 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Luke 17"
 linkTitle: "17"
 description: "In this chapter: To avoid offences, To pray for increase of faith, Humility taught. (11–19). Ten lepers cleansed. (1–10). Christ's kingdom. (20–37)."
 weight: 17
