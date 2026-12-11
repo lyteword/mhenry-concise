@@ -1,5 +1,5 @@
 ---
-title: "Leviticus 18 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Leviticus 18"
 linkTitle: "18"
 description: "In this chapter: Unlawful marriages and fleshly lusts. (1-30)."
 weight: 18

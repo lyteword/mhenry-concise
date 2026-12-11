@@ -1,5 +1,5 @@
 ---
-title: "Leviticus 21 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Leviticus 21"
 linkTitle: "21"
 description: "In this chapter: Laws concerning the priests. (1-24)."
 weight: 21

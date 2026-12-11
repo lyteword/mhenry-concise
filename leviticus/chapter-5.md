@@ -1,5 +1,5 @@
 ---
-title: "Leviticus 5 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Leviticus 5"
 linkTitle: "5"
 description: "In this chapter: Concerning various trespasses. (1–13). Concerning trespasses against the Lord. (14–19)."
 weight: 5

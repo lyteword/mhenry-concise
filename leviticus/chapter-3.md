@@ -1,5 +1,5 @@
 ---
-title: "Leviticus 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Leviticus 3"
 linkTitle: "3"
 description: "In this chapter: The peace-offering of the herd. (1–5). The peace-offering of the flock. (6–17)."
 weight: 3

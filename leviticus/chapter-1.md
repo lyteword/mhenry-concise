@@ -1,5 +1,5 @@
 ---
-title: "Leviticus 1 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Leviticus 1"
 linkTitle: "1"
 description: "In this chapter: The offerings. (1, 2). From the herds. (3–9). From the flocks, and of fowls. (10–17)."
 weight: 1

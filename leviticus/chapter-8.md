@@ -1,5 +1,5 @@
 ---
-title: "Leviticus 8 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Leviticus 8"
 linkTitle: "8"
 description: "In this chapter: The consecration of Aaron and his sons. (1–13). The offerings of consecration. (14–36)."
 weight: 8

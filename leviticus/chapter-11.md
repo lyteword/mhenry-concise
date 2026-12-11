@@ -1,5 +1,5 @@
 ---
-title: "Leviticus 11 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Leviticus 11"
 linkTitle: "11"
 description: "In this chapter: What animals were clean and unclean. (1-47)."
 weight: 11
