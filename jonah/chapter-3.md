@@ -1,5 +1,5 @@
 ---
-title: "Jonah 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Jonah 3"
 linkTitle: "3"
 description: "In this chapter: Jonah sent again to Nineveh, preaches there. (1–4). Nineveh is spared upon the repentance of the inhabitants. (5–10)."
 weight: 3

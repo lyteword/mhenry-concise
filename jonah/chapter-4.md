@@ -1,5 +1,5 @@
 ---
-title: "Jonah 4 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Jonah 4"
 linkTitle: "4"
 description: "In this chapter: Jonah repines at God's mercy to Nineveh, and is reproved. (1–4). He is taught by the withering of a gourd, that he did wrong. (5–11)."
 weight: 4

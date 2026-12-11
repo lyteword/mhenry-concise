@@ -1,5 +1,5 @@
 ---
-title: "Jonah 2 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Jonah 2"
 linkTitle: "2"
 description: "In this chapter: The prayer of Jonah. (1–9). He is delivered from the fish. (10)."
 weight: 2
