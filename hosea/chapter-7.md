@@ -1,5 +1,5 @@
 ---
-title: "Hosea 7 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Hosea 7"
 linkTitle: "7"
 description: "In this chapter: The manifold sins of Israel. (1-7). Their senselessness and hypocrisy. (8-16)."
 weight: 7

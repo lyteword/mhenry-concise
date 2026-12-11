@@ -1,5 +1,5 @@
 ---
-title: "Hosea 6 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Hosea 6"
 linkTitle: "6"
 description: "In this chapter: An exhortation to repentance. (1-3). Israel's instability and breach of the covenant. (4-11)."
 weight: 6

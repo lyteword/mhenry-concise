@@ -1,7 +1,7 @@
 ---
-title: "Hosea 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Hosea 3"
 linkTitle: "3"
-description: "In this chapter: "
+description: "In this chapter:"
 weight: 3
 ---
 
