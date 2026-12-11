@@ -1,5 +1,5 @@
 ---
-title: "2 Samuel 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Samuel 3"
 linkTitle: "3"
 description: "In this chapter: David's power increases His family. (1–6). Abner revolts to David. (7–21). Joab kills Abner David mourns for him. (22–39)."
 weight: 3

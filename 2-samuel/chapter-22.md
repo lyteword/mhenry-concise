@@ -1,5 +1,5 @@
 ---
-title: "2 Samuel 22 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Samuel 22"
 linkTitle: "22"
 description: "In this chapter: David's psalm of thanksgiving. (1-51)."
 weight: 22

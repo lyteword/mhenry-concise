@@ -1,5 +1,5 @@
 ---
-title: "2 Samuel 10 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Samuel 10"
 linkTitle: "10"
 description: "In this chapter: David's messengers ill-treated by Hanun. (1–5). The Ammonites defeated. (6–14). The Syrians defeated. (15–19)."
 weight: 10
