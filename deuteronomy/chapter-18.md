@@ -1,5 +1,5 @@
 ---
-title: "Deuteronomy 18 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Deuteronomy 18"
 linkTitle: "18"
 description: "In this chapter: A provision respecting Levites. (1–8). The abominations of the Canaanites to be avoided. (9–14). Christ the great Prophet. (15–22)."
 weight: 18

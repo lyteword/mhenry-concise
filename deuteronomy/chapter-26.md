@@ -1,5 +1,5 @@
 ---
-title: "Deuteronomy 26 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Deuteronomy 26"
 linkTitle: "26"
 description: "In this chapter: Confession in offering the first-fruits. (1–11). The prayer after disposal of the third year's tithe. (12–15). The covenant between God and the people. (16–19)."
 weight: 26
