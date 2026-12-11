@@ -1,5 +1,5 @@
 ---
-title: "Jeremiah 50 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Jeremiah 50"
 linkTitle: "50"
 description: "In this chapter: The ruin of Babylon. (1-3, 8-16, 21-32, 35-46) . The redemption of God's people. (4-7, 17-20, 33, 34)."
 weight: 50

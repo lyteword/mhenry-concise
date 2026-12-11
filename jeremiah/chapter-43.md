@@ -1,5 +1,5 @@
 ---
-title: "Jeremiah 43 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Jeremiah 43"
 linkTitle: "43"
 description: "In this chapter: The leaders carry the people to Egypt. (1-7). Jeremiah foretells the conquest of Egypt. (8-13)."
 weight: 43

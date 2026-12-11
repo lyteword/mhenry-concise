@@ -1,5 +1,5 @@
 ---
-title: "Jeremiah 35 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Jeremiah 35"
 linkTitle: "35"
 description: "In this chapter: The obedience of the Rechabites. (1-11). The Jews' disobedience to the Lord. (12-19)."
 weight: 35

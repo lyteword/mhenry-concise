@@ -1,5 +1,5 @@
 ---
-title: "Jeremiah 26 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Jeremiah 26"
 linkTitle: "26"
 description: "In this chapter: The destruction of the temple and city foretold. (1-6). Jeremiah's life is threatened. (7-15). He is defended by the elders. (16-24)."
 weight: 26
