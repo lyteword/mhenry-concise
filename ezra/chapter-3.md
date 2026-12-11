@@ -1,5 +1,5 @@
 ---
-title: "Ezra 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ezra 3"
 linkTitle: "3"
 description: "In this chapter: The altar and festivals. (1–7). The foundations of the temple laid. (8–13)."
 weight: 3
