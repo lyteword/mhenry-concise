@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 18 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 18"
 linkTitle: "18"
 description: "In this chapter: David's victories. (1-17)."
 weight: 18

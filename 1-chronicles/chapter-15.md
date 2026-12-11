@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 15 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 15"
 linkTitle: "15"
 description: "In this chapter: Preparations for the removal of the ark. (1–24). The removal of the ark. (25–29)."
 weight: 15

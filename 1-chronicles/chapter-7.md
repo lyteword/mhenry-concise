@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 7 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 7"
 linkTitle: "7"
 description: "In this chapter: Genealogies. (1-40)."
 weight: 7

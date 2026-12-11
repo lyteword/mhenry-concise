@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 27 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 27"
 linkTitle: "27"
 description: "In this chapter: David's military force. (1–15). Princes and officers. (16–34)."
 weight: 27

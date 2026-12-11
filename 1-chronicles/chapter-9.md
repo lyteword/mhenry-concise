@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 9 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 9"
 linkTitle: "9"
 description: "In this chapter: Genealogies. (1-44)."
 weight: 9

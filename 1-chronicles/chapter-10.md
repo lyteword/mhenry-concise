@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 10 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 10"
 linkTitle: "10"
 description: "In this chapter: The death of Saul. (1-14)."
 weight: 10

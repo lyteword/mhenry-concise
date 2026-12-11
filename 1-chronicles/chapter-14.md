@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 14 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 14"
 linkTitle: "14"
 description: "In this chapter: David's victories. (1-17)."
 weight: 14

@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 26 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 26"
 linkTitle: "26"
 description: "In this chapter: The offices of the Levites. (1-32)."
 weight: 26

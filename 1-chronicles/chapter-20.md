@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 20 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 20"
 linkTitle: "20"
 description: "In this chapter: David's wars. (1-8)."
 weight: 20
