@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 31 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 31"
 linkTitle: "31"
 description: "In this chapter: Hezekiah destroys idolatry. (1-21)."
 weight: 31

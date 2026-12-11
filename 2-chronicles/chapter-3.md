@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 3"
 linkTitle: "3"
 description: "In this chapter: The building of the temple. (1-17)."
 weight: 3

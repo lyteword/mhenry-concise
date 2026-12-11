@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 23 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 23"
 linkTitle: "23"
 description: "In this chapter: Joash crowned, and Athaliah slain. (1-21)."
 weight: 23

@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 7 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 7"
 linkTitle: "7"
 description: "In this chapter: God's answer to Solomon's prayer. (1-22)."
 weight: 7

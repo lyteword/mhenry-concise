@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 22 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 22"
 linkTitle: "22"
 description: "In this chapter: The reign of Ahaziah, Athaliah destroys the royal family. (1-12)."
 weight: 22

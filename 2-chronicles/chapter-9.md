@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 9 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 9"
 linkTitle: "9"
 description: "In this chapter: The queen of Sheba. (1–12). Solomon's riches, and his death. (13–31)."
 weight: 9

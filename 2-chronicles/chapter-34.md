@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 34 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 34"
 linkTitle: "34"
 description: "In this chapter: Josiah's good reign in Judah. (1-33)."
 weight: 34

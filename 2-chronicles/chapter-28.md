@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 28 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 28"
 linkTitle: "28"
 description: "In this chapter: The wicked reign of Ahaz in Judah. (1-27)."
 weight: 28

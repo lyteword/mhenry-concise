@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 24 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 24"
 linkTitle: "24"
 description: "In this chapter: Joash, of Judah, The temple repaired. (1–14). Joash falls into idolatry, He is slain by his servants. (15–27)."
 weight: 24

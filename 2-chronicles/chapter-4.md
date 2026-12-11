@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 4 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 4"
 linkTitle: "4"
 description: "In this chapter: The furniture of the temple. (1-22)."
 weight: 4
