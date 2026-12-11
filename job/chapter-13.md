@@ -1,5 +1,5 @@
 ---
-title: "Job 13 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Job 13"
 linkTitle: "13"
 description: "In this chapter: Job reproves his friends. (1–12). He professes his confidence in God. (13–22). Job entreats to know his sins. (23–28)."
 weight: 13

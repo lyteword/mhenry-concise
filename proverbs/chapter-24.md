@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 24"
+linkTitle: "24"
+description: "Proverbs 24 (Matthew Henry Concise): Envy not sinners. And let not a desire ever come into thy mind, Oh that I could shake off restraints!"
 weight: 24
 ---
 

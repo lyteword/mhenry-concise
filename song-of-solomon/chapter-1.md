@@ -1,5 +1,5 @@
 ---
-title: "Song Of Solomon 1 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Song Of Solomon 1"
 linkTitle: "1"
 description: "In this chapter: The title. (1) . The church confesses her deformity. (2-6) . The church beseeches Christ to lead her to the resting-place of his people. (7,8) . Christ's commendation of the church, Her esteem for Him. (9-17)."
 weight: 1

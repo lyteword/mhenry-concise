@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 14 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 14"
 linkTitle: "14"
 description: "In this chapter: Asa's piety, He strengthens his kingdom. (1-15)."
 weight: 14

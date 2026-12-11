@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 14"
+linkTitle: "14"
+description: "Proverbs 14 (Matthew Henry Concise): A woman who has no fear of God, who is wilful and wasteful, and indulges her ease, will as certainly ruin her family, as if she plucked her house down."
 weight: 14
 ---
 

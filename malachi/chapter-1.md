@@ -1,5 +1,5 @@
 ---
-title: "Malachi 1 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Malachi 1"
 linkTitle: "1"
 description: "In this chapter: The ingratitude of Israel. (1–5). They are careless in God's institutions. (6–14)."
 weight: 1

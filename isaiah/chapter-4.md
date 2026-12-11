@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 4 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 4"
 linkTitle: "4"
 description: "In this chapter: The havoc occasioned by war. (1). The times of the Messiah. (2-6)."
 weight: 4

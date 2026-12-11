@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 29 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 29"
 linkTitle: "29"
 description: "In this chapter: Judgements on Jerusalem and on its enemies. (1-8). The senselessness and hypocrisy of the Jews. (9-16). The conversion of the Gentiles, and future blessings for the Jews. (17-24)."
 weight: 29

@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 16"
+linkTitle: "16"
+description: "Proverbs 16 (Matthew Henry Concise): The renewing grace of God alone prepares the heart for every good work. This teaches us that we are not sufficient of ourselves to think or speak any..."
 weight: 16
 ---
 

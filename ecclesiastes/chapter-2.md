@@ -1,5 +1,5 @@
 ---
-title: "Ecclesiastes 2 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ecclesiastes 2"
 linkTitle: "2"
 description: "In this chapter: The vanity and vexation of mirth, sensual pleasure, riches, and pomp. (1-11). Human wisdom insufficient. (12-17). This world to be used according to the will of God. (18-26)."
 weight: 2

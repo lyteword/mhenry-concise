@@ -1,5 +1,5 @@
 ---
-title: "Numbers 24 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Numbers 24"
 linkTitle: "24"
 description: "In this chapter: Balaam, leaving divinations, prophesies the happiness of Israel. (1–9). Balak dismisses Balaam in anger. (10–14). Balaam's prophecies. (15–25)."
 weight: 24

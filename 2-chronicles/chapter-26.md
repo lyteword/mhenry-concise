@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 26 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 26"
 linkTitle: "26"
 description: "In this chapter: Uzziah's good reign in Judah. (1–15). Uzziah's attempt to burn incense. (16–23)."
 weight: 26

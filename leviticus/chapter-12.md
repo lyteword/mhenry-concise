@@ -1,5 +1,5 @@
 ---
-title: "Leviticus 12 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Leviticus 12"
 linkTitle: "12"
 description: "In this chapter: Ceremonial purification. (1-8)."
 weight: 12

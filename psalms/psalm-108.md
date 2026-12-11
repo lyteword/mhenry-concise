@@ -1,4 +1,7 @@
 ---
+title: "Psalm 108"
+linkTitle: "108"
+description: "Psalm 108 (Matthew Henry Concise): We may usefully select passages from different psalms, as here, Ps 57; 60, to help our devotions, and enliven our gratitude. When the heart is firm in..."
 weight: 108
 ---
 

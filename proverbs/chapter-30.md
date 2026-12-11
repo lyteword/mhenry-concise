@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 30"
+linkTitle: "30"
+description: "Proverbs 30 (Matthew Henry Concise): Agur speaks of himself as wanting a righteousness, and having done very foolishly. And it becomes us all to have low thoughts of ourselves. He speaks of..."
 weight: 30
 ---
 

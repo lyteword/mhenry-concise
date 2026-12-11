@@ -1,5 +1,5 @@
 ---
-title: "Jeremiah 28 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Jeremiah 28"
 linkTitle: "28"
 description: "In this chapter: A false prophet opposes Jeremiah. (1-9). The false prophet warned of his approaching death. (10-17)."
 weight: 28

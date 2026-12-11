@@ -1,5 +1,5 @@
 ---
-title: "Job 15 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Job 15"
 linkTitle: "15"
 description: "In this chapter: Eliphaz reproves Job. (1–16). The unquietness of wicked men. (17–35)."
 weight: 15

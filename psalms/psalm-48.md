@@ -1,5 +1,5 @@
 ---
-title: "Psalms 48 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Psalms 48"
 linkTitle: "48"
 description: "In this chapter: The glories of the church of Christ.."
 weight: 48

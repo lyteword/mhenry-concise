@@ -1,5 +1,5 @@
 ---
-title: "Hosea 10 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Hosea 10"
 linkTitle: "10"
 description: "In this chapter: The idolatry of Israel. (1-8). They are exhorted to repentance. (9-15)."
 weight: 10

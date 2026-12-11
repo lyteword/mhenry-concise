@@ -1,5 +1,5 @@
 ---
-title: "Ezekiel 18 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ezekiel 18"
 linkTitle: "18"
 description: "In this chapter: God has no respect of persons. (1-20). The Divine providence is vindicated. (21-29). A gracious invitation to repentance. (30-32)."
 weight: 18

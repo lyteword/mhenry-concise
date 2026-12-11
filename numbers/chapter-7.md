@@ -1,5 +1,5 @@
 ---
-title: "Numbers 7 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Numbers 7"
 linkTitle: "7"
 description: "In this chapter: The offerings of the princes at the dedication of the tabernacle. (1–9). The offerings of the princes at the dedication of the altar. (10–89)."
 weight: 7

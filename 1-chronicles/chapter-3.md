@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 3"
 linkTitle: "3"
 description: "In this chapter: Genealogies. (1-24)."
 weight: 3

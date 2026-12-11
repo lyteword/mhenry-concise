@@ -1,5 +1,5 @@
 ---
-title: "Numbers 27 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Numbers 27"
 linkTitle: "27"
 description: "In this chapter: The daughters of Zelophehad apply for an inheritance, The law of inheritances. (1–11). Moses warned of his death. (12–14). Joshua appointed to succeed Moses. (15–23)."
 weight: 27

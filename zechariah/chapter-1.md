@@ -1,5 +1,5 @@
 ---
-title: "Zechariah 1 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Zechariah 1"
 linkTitle: "1"
 description: "In this chapter: An exhortation to repentance. (1–6). A vision of the ministry of angels. (7–17). The security of the Jews and the destruction of their enemies. (18–21)."
 weight: 1

@@ -1,5 +1,5 @@
 ---
-title: "Leviticus 16 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Leviticus 16"
 linkTitle: "16"
 description: "In this chapter: The great day of atonement. (1–14). The sacrifices on it, The scape-goat. (15–34)."
 weight: 16

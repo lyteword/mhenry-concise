@@ -1,5 +1,5 @@
 ---
-title: "Ezekiel 4 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ezekiel 4"
 linkTitle: "4"
 description: "In this chapter: The siege of Jerusalem. (1-8). The famine the inhabitants would suffer. (9-17)."
 weight: 4

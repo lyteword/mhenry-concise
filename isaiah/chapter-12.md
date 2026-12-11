@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 12 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 12"
 linkTitle: "12"
 description: "In this chapter: This is a hymn of praise suited to the times of the Messiah. (1-6)."
 weight: 12

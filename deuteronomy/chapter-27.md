@@ -1,5 +1,5 @@
 ---
-title: "Deuteronomy 27 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Deuteronomy 27"
 linkTitle: "27"
 description: "In this chapter: The law to be written on stones in the promised land. (1–10). The curses to be pronounced on mount Ebal. (11–26)."
 weight: 27

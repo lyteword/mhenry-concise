@@ -1,5 +1,5 @@
 ---
-title: "Esther 8 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Esther 8"
 linkTitle: "8"
 description: "In this chapter: Mordecai is advanced. (1, 2). Esther makes suit for the Jews. (3–14). Mordecai honoured, The joy of the Jews. (15–17)."
 weight: 8

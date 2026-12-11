@@ -1,5 +1,5 @@
 ---
-title: "Jeremiah 47 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Jeremiah 47"
 linkTitle: "47"
 description: "In this chapter: The calamities of the Philistines. (1-7)."
 weight: 47

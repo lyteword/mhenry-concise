@@ -1,5 +1,5 @@
 ---
-title: "Genesis 5 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Genesis 5"
 linkTitle: "5"
 description: "In this chapter: Adam and Seth. (1–5). The patriarchs from Seth to Enoch. (6–20). Enoch. (21–24). Methuselah to Noah. (25–32)."
 weight: 5

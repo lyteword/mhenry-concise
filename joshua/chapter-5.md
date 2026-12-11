@@ -1,5 +1,5 @@
 ---
-title: "Joshua 5 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Joshua 5"
 linkTitle: "5"
 description: "In this chapter: The Canaanites are afraid, Circumcision renewed. (1–9). The passover at Gilgal, The manna ceases. (10–12). The Captain of the Lord's host appears to Joshua. (13–15)."
 weight: 5

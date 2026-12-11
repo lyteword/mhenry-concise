@@ -1,5 +1,5 @@
 ---
-title: "Job 7 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Job 7"
 linkTitle: "7"
 description: "In this chapter: Job's troubles. (1–6). Job expostulates with God. (7–16). He begs release. (17–21)."
 weight: 7

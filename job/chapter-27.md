@@ -1,5 +1,5 @@
 ---
-title: "Job 27 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Job 27"
 linkTitle: "27"
 description: "In this chapter: Job protests his sincerity. (1–6). The hypocrite is without hope. (7–10). The miserable end of the wicked. (11–23)."
 weight: 27

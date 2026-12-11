@@ -1,5 +1,5 @@
 ---
-title: "Hebrews 1 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Hebrews 1"
 linkTitle: "1"
 description: "In this chapter: The surpassing dignity of the Son of God in his Divine person, and in his creating and mediatorial work. (1–3). And in his superiority to all the holy angels. (4–14)."
 weight: 1

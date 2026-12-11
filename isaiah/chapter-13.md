@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 13 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 13"
 linkTitle: "13"
 description: "In this chapter: The armies of God's wrath. (1-5). The conquest of Babylon. (6-18). Its final desolation. (19-22)."
 weight: 13

@@ -1,5 +1,5 @@
 ---
-title: "Numbers 8 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Numbers 8"
 linkTitle: "8"
 description: "In this chapter: The lamps of the sanctuary. (1–4). Consecration of the Levites, and their service. (5–26)."
 weight: 8

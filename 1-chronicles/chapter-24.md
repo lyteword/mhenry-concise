@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 24 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 24"
 linkTitle: "24"
 description: "In this chapter: The divisions of the priests and Levites. (1-31)."
 weight: 24

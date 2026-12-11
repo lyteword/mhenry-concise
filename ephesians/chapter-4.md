@@ -1,5 +1,5 @@
 ---
-title: "Ephesians 4 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ephesians 4"
 linkTitle: "4"
 description: "In this chapter: Exhortations to mutual forbearance and union. (1–6). To a due use of spiritual gifts and graces. (7–16). To purity and holiness. (17–24). And to take heed of the sins practised among the heathen. (25–32)."
 weight: 4

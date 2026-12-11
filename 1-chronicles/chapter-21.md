@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 21 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 21"
 linkTitle: "21"
 description: "In this chapter: David's numbering the people. (1-30)."
 weight: 21

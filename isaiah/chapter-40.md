@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 40 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 40"
 linkTitle: "40"
 description: "In this chapter: The preaching of the gospel, and glad tidings of the coming of Christ. (1-11). The almighty power of God. (12-17). The folly of idolatry. (18-26). Against unbelief. (27-31)."
 weight: 40

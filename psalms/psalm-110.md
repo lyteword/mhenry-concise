@@ -1,5 +1,5 @@
 ---
-title: "Psalms 110 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Psalms 110"
 linkTitle: "110"
 description: "In this chapter: Christ's kingdom. (1-7)."
 weight: 110

@@ -1,5 +1,5 @@
 ---
-title: "Ezra 5 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ezra 5"
 linkTitle: "5"
 description: "In this chapter: The leaders forward the building of the temple. (1, 2). letter against the Jews. (3–17)."
 weight: 5

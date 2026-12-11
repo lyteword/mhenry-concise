@@ -1,5 +1,5 @@
 ---
-title: "2 Samuel 9 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Samuel 9"
 linkTitle: "9"
 description: "In this chapter: David sends for Mephibosheth. (1–8). And provides for him. (9–13)."
 weight: 9

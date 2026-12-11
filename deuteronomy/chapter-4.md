@@ -1,5 +1,5 @@
 ---
-title: "Deuteronomy 4 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Deuteronomy 4"
 linkTitle: "4"
 description: "In this chapter: Earnest exhortations to obedience, and dissuasives from idolatry. (1–23). Warnings against disobedience, and promises of mercy. (24–40). Cities of refuge appointed. (41–49)."
 weight: 4

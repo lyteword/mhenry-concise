@@ -1,5 +1,5 @@
 ---
-title: "Psalms 47 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Psalms 47"
 linkTitle: "47"
 description: "In this chapter: The people exhorted to praise God.."
 weight: 47

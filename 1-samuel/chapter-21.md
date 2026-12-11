@@ -1,5 +1,5 @@
 ---
-title: "1 Samuel 21 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Samuel 21"
 linkTitle: "21"
 description: "In this chapter: David with Ahimelech. (1–9). David at Gath feigns himself mad. (10–15)."
 weight: 21

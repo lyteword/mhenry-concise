@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 16 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 16"
 linkTitle: "16"
 description: "In this chapter: Asa seeks the aid of the Syrians, His death. (1-14)."
 weight: 16

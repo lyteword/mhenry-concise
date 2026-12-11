@@ -1,5 +1,5 @@
 ---
-title: "Esther 10 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Esther 10"
 linkTitle: "10"
 description: "In this chapter: Greatness of Ahasuerus—Mordecai's advancement. (1-3)."
 weight: 10

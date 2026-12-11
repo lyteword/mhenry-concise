@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 1 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 1"
 linkTitle: "1"
 description: "In this chapter: Solomon's choice of wisdom, His strength and wealth. (1-17)."
 weight: 1

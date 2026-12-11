@@ -1,5 +1,5 @@
 ---
-title: "Zechariah 14 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Zechariah 14"
 linkTitle: "14"
 description: "In this chapter: The sufferings of Jerusalem. (1–7). Encouraging prospects, and the destruction of her enemies. (8–15). The holiness of the latter days. (16–21)."
 weight: 14

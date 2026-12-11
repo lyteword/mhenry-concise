@@ -1,5 +1,5 @@
 ---
-title: "Ezekiel 10 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ezekiel 10"
 linkTitle: "10"
 description: "In this chapter: A vision of the burning of the city. (1-7). The Divine glory departing from the temple. (8-22)."
 weight: 10

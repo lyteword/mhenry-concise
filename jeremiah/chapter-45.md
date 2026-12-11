@@ -1,5 +1,5 @@
 ---
-title: "Jeremiah 45 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Jeremiah 45"
 linkTitle: "45"
 description: "In this chapter: An encouragement sent to Baruch. (1-5)."
 weight: 45

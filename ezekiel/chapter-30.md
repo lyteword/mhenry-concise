@@ -1,5 +1,5 @@
 ---
-title: "Ezekiel 30 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ezekiel 30"
 linkTitle: "30"
 description: "In this chapter: A prophecy against Egypt. (1-19). Another. (20-26)."
 weight: 30

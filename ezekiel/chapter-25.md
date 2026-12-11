@@ -1,5 +1,5 @@
 ---
-title: "Ezekiel 25 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ezekiel 25"
 linkTitle: "25"
 description: "In this chapter: Judgments against the Ammonites. (1-7). Against the Moabites, Edomites, and Philistines. (8-17)."
 weight: 25

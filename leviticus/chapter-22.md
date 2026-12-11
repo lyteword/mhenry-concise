@@ -1,5 +1,5 @@
 ---
-title: "Leviticus 22 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Leviticus 22"
 linkTitle: "22"
 description: "In this chapter: Laws concerning the priests and sacrifices. (1-33)."
 weight: 22

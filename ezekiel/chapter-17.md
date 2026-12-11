@@ -1,5 +1,5 @@
 ---
-title: "Ezekiel 17 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ezekiel 17"
 linkTitle: "17"
 description: "In this chapter: A parable relative to the Jewish nation. (1-10). to which an explanation is added. (11-21). A direct promise of the Messiah. (22-24)."
 weight: 17

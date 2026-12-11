@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 6 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 6"
 linkTitle: "6"
 description: "In this chapter: Genealogies. (1-81)."
 weight: 6

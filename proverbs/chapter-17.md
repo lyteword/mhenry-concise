@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 17"
+linkTitle: "17"
+description: "Proverbs 17 (Matthew Henry Concise): These words recommend family love and peace, as needful for the comfort of human life."
 weight: 17
 ---
 

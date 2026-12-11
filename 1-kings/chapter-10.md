@@ -1,5 +1,5 @@
 ---
-title: "1 Kings 10 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Kings 10"
 linkTitle: "10"
 description: "In this chapter: The queen of Sheba's visit to Solomon. (1–13). Solomon's wealth. (14–29)."
 weight: 10

@@ -1,5 +1,5 @@
 ---
-title: "Judges 20 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Judges 20"
 linkTitle: "20"
 description: "In this chapter: The tribe of Benjamin nearly extirpated. (1-48)."
 weight: 20

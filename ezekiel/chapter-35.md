@@ -1,5 +1,5 @@
 ---
-title: "Ezekiel 35 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ezekiel 35"
 linkTitle: "35"
 description: "In this chapter: A prophecy against Edom. (1-15)."
 weight: 35

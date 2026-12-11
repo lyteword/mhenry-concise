@@ -1,5 +1,5 @@
 ---
-title: "Nehemiah 9 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Nehemiah 9"
 linkTitle: "9"
 description: "In this chapter: A solemn fast. (1–3). Prayer and confession of sin. (4–38)."
 weight: 9

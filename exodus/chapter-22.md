@@ -1,5 +1,5 @@
 ---
-title: "Exodus 22 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Exodus 22"
 linkTitle: "22"
 description: "In this chapter: Judicial laws. (1-31)."
 weight: 22

@@ -1,5 +1,5 @@
 ---
-title: "Daniel 11 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Daniel 11"
 linkTitle: "11"
 description: "In this chapter: The vision of the Scriptures of truth. (1-45)."
 weight: 11

@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 20"
+linkTitle: "20"
+description: "Proverbs 20 (Matthew Henry Concise): It seems hard to believe that men of the greatest abilities, as well as the ignorant, should render themselves fools and madmen, merely for the taste or..."
 weight: 20
 ---
 

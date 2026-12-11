@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 10 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 10"
 linkTitle: "10"
 description: "In this chapter: The ten tribes revolt from Rehoboam. (1-19)."
 weight: 10

@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 10 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 10"
 linkTitle: "10"
 description: "In this chapter: Woes against proud oppressors. (1-4). The Assyrian but an instrument in the hand of God for the punishment of his people. (5-19). The deliverance from him. (20-34)."
 weight: 10

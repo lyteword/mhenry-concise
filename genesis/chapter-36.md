@@ -1,5 +1,5 @@
 ---
-title: "Genesis 36 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Genesis 36"
 linkTitle: "36"
 description: "In this chapter: Esau and his descendants. (1-43)."
 weight: 36

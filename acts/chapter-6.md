@@ -1,5 +1,5 @@
 ---
-title: "Acts 6 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Acts 6"
 linkTitle: "6"
 description: "In this chapter: The appointment of deacons. (1–7). Stephen falsely accused of blasphemy. (8–15)."
 weight: 6

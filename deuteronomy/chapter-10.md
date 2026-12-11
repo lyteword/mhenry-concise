@@ -1,5 +1,5 @@
 ---
-title: "Deuteronomy 10 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Deuteronomy 10"
 linkTitle: "10"
 description: "In this chapter: God's mercies to Israel after their rebellion. (1–11). An exhortation to obedience. (12–22)."
 weight: 10

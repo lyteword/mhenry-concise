@@ -1,5 +1,5 @@
 ---
-title: "Numbers 21 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Numbers 21"
 linkTitle: "21"
 description: "In this chapter: The Canaanites of Arad destroyed. (1–3). The people murmuring, are plagued with fiery serpents, They repenting, are healed through the brazen serpent. (4–9). Further journeys of the Israelites. (10–20). Sihon and Og overcome, Their land possessed. (21–35)."
 weight: 21

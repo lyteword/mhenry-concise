@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 29"
+linkTitle: "29"
+description: "Proverbs 29 (Matthew Henry Concise): If God wounds, who can heal? The word of God warns all to flee from the wrath to come, to the hope set before us in Jesus Christ."
 weight: 29
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Habakkuk 2 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Habakkuk 2"
 linkTitle: "2"
 description: "In this chapter: Habakkuk must wait in faith. (1–4). Judgments upon the Chaldeans. (5–14). Also upon drunkenness and idolatry. (15–20)."
 weight: 2

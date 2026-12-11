@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 15"
+linkTitle: "15"
+description: "Proverbs 15 (Matthew Henry Concise): A right cause will be better pleaded with meekness than with passion. Nothing stirs up anger like grievous words."
 weight: 15
 ---
 

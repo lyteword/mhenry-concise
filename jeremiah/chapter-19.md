@@ -1,5 +1,5 @@
 ---
-title: "Jeremiah 19 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Jeremiah 19"
 linkTitle: "19"
 description: "In this chapter: By the type of breaking an earthen vessel, Jeremiah is to predict the destruction of Judah. (1-15)."
 weight: 19

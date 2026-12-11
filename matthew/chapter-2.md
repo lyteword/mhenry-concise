@@ -1,5 +1,5 @@
 ---
-title: "Matthew 2 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Matthew 2"
 linkTitle: "2"
 description: "In this chapter: The wise men's search after Christ. (1–8). The wise men worship Jesus. (9–12). Jesus carried into Egypt. (13–15). Herod causes the infants of Bethlehem to be massacred. (16–18). Death of Herod, Jesus brought to Nazareth. (19–23)."
 weight: 2

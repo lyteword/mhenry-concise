@@ -1,5 +1,5 @@
 ---
-title: "Psalms 45 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Psalms 45"
 linkTitle: "45"
 description: "In this chapter: This psalm is a prophecy of Messiah the Prince, and points to him as a Bridegroom espousing the church to himself, and as a King ruling in it, and for it.."
 weight: 45

@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 38 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 38"
 linkTitle: "38"
 description: "In this chapter: Hezekiah's sickness and recovery. (1-8). His thanksgiving. (9-22)."
 weight: 38

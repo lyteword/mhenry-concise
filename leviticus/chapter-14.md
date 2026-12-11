@@ -1,5 +1,5 @@
 ---
-title: "Leviticus 14 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Leviticus 14"
 linkTitle: "14"
 description: "In this chapter: Of declaring the leper to be clean. (1–9). The sacrifices to be offered by him. (10–32). The leprosy in a house. (33–53). Summary of the law concerning leprosy. (54–57)."
 weight: 14

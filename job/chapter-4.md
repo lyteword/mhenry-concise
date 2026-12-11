@@ -1,5 +1,5 @@
 ---
-title: "Job 4 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Job 4"
 linkTitle: "4"
 description: "In this chapter: Eliphaz reproves Job. (1–6). And maintains that God's judgments are for the wicked. (7–11). The vision of Eliphaz. (12–21)."
 weight: 4

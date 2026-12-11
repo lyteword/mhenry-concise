@@ -1,7 +1,7 @@
 ---
-title: "Psalms 119 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Psalms 119"
 linkTitle: "119"
-description: "In this chapter: "
+description: "In this chapter:"
 weight: 119
 ---
 

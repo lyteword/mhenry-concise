@@ -1,5 +1,5 @@
 ---
-title: "Micah 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Micah 3"
 linkTitle: "3"
 description: "In this chapter: The cruelty of the princes, and the falsehood of the prophets. (1–8). Their false security. (9–12)."
 weight: 3

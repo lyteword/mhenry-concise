@@ -1,5 +1,5 @@
 ---
-title: "Joshua 6 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Joshua 6"
 linkTitle: "6"
 description: "In this chapter: The siege of Jericho. (1–5). The city is compassed. (6–16). Jericho is taken, Rahab and her family are saved. (17–27)."
 weight: 6

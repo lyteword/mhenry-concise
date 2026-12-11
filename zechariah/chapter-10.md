@@ -1,5 +1,5 @@
 ---
-title: "Zechariah 10 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Zechariah 10"
 linkTitle: "10"
 description: "In this chapter: Blessings to be sought from the Lord. (1–5). God will restore his people. (6–12)."
 weight: 10

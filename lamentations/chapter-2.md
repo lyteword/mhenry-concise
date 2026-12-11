@@ -1,5 +1,5 @@
 ---
-title: "Lamentations 2 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Lamentations 2"
 linkTitle: "2"
 description: "In this chapter: Lamentation for the misery of Jerusalem. (1-22)."
 weight: 2

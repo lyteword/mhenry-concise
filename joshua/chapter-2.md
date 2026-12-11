@@ -1,5 +1,5 @@
 ---
-title: "Joshua 2 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Joshua 2"
 linkTitle: "2"
 description: "In this chapter: Rahab receives and hides two Israelites. (1–7). Rahab and the spies. (8–21). The return of the spies. (22–24)."
 weight: 2

@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 8 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 8"
 linkTitle: "8"
 description: "In this chapter: Solomon's buildings and trade. (1-18)."
 weight: 8

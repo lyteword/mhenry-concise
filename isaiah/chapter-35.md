@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 35 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 35"
 linkTitle: "35"
 description: "In this chapter: The flourishing state of Christ's kingdom. (1-4). The privileges of his people. (5-10)."
 weight: 35

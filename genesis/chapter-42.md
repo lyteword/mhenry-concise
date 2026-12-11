@@ -1,5 +1,5 @@
 ---
-title: "Genesis 42 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Genesis 42"
 linkTitle: "42"
 description: "In this chapter: Jacob sends ten sons to buy corn. (1–6). Joseph's treatment of his brethren. (7–20). Their remorse, Simeon detained. (21–24). The rest return with corn. (25–28). Jacob refuses to send Benjamin to Egypt. (29–38)."
 weight: 42

@@ -1,5 +1,5 @@
 ---
-title: "Deuteronomy 7 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Deuteronomy 7"
 linkTitle: "7"
 description: "In this chapter: Intercourse with the Canaanites forbidden. (1–11). Promises if they were obedient. (12–26)."
 weight: 7

@@ -1,5 +1,5 @@
 ---
-title: "Ezekiel 42 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ezekiel 42"
 linkTitle: "42"
 description: "In this chapter: The Vision of the Temple. (1-20)."
 weight: 42

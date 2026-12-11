@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 4 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 4"
 linkTitle: "4"
 description: "In this chapter: Genealogies. (1-43)."
 weight: 4

@@ -1,5 +1,5 @@
 ---
-title: "Revelation 6 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Revelation 6"
 linkTitle: "6"
 description: "In this chapter: The opening of the seals, The first, second, third, and fourth. (1–8). The fifth. (9–11). The sixth. (12–17)."
 weight: 6

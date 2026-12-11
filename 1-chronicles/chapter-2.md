@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 2 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 2"
 linkTitle: "2"
 description: "In this chapter: Genealogies. (1-55)."
 weight: 2

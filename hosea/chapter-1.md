@@ -1,5 +1,5 @@
 ---
-title: "Hosea 1 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Hosea 1"
 linkTitle: "1"
 description: "In this chapter: Under a figure, is represented the shameful idolatry of the ten tribes. (1-7). The calling of the Gentiles, and the uniting Israel and Judah under the Messiah. (8-11)."
 weight: 1

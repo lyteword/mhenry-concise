@@ -1,5 +1,5 @@
 ---
-title: "Judges 7 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Judges 7"
 linkTitle: "7"
 description: "In this chapter: Gideon's army reduced. (1–8). Gideon is encouraged. (9–15). The defeat of the Midianites. (16–22). The Ephraimites take Oreb and Zeeb. (23–25)."
 weight: 7

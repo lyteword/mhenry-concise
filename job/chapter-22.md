@@ -1,5 +1,5 @@
 ---
-title: "Job 22 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Job 22"
 linkTitle: "22"
 description: "In this chapter: Eliphaz shows that a man's goodness profits not God. (1–4). Job accused of oppression. (5–14). The world before the flood. (15–20). Eliphaz exhorts Job to repentance. (21–30)."
 weight: 22

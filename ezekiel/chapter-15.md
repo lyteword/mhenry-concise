@@ -1,5 +1,5 @@
 ---
-title: "Ezekiel 15 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ezekiel 15"
 linkTitle: "15"
 description: "In this chapter: Jerusalem like an unfruitful vine. (1-8)."
 weight: 15

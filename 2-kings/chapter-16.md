@@ -1,5 +1,5 @@
 ---
-title: "2 Kings 16 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Kings 16"
 linkTitle: "16"
 description: "In this chapter: Ahaz, king of Judah, His wicked reign. (1–9). Ahaz takes a pattern from an idol's altar. (10–16). Ahaz spoils the temple. (17–20)."
 weight: 16

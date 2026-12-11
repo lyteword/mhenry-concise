@@ -1,5 +1,5 @@
 ---
-title: "1 Samuel 29 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Samuel 29"
 linkTitle: "29"
 description: "In this chapter: David objected to by the Philistines. (1–5). He is dismissed by Achish. (6–11)."
 weight: 29

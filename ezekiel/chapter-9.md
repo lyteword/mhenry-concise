@@ -1,5 +1,5 @@
 ---
-title: "Ezekiel 9 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ezekiel 9"
 linkTitle: "9"
 description: "In this chapter: A vision denoting the destruction of the inhabitants of Jerusalem, and the departure of the symbol of the Divine presence. (1-11)."
 weight: 9

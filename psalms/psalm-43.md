@@ -1,5 +1,5 @@
 ---
-title: "Psalms 43 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Psalms 43"
 linkTitle: "43"
 description: "In this chapter: David endeavours to still his spirit, with hope and confidence in God. (1-5)."
 weight: 43

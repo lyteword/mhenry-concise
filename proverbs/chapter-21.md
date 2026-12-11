@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 21"
+linkTitle: "21"
+description: "Proverbs 21 (Matthew Henry Concise): The believer, perceiving that the Lord rules every heart as he sees fit, like the husbandman who turns the water through his grounds as he pleases, seeks..."
 weight: 21
 ---
 

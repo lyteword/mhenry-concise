@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 18 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 18"
 linkTitle: "18"
 description: "In this chapter: Jehoshaphat's alliance with Ahab. (1-34)."
 weight: 18

@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 22"
+linkTitle: "22"
+description: "Proverbs 22 (Matthew Henry Concise): We should be more careful to do that by which we may get and keep a good name, than to raise or add unto a great estate."
 weight: 22
 ---
 

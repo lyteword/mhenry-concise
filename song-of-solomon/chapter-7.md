@@ -1,5 +1,5 @@
 ---
-title: "Song Of Solomon 7 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Song Of Solomon 7"
 linkTitle: "7"
 description: "In this chapter: The graces of the church. (1-9) . The delight of the church in Christ. (10-13)."
 weight: 7

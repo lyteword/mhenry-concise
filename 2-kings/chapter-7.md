@@ -1,5 +1,5 @@
 ---
-title: "2 Kings 7 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Kings 7"
 linkTitle: "7"
 description: "In this chapter: Elisha prophesies plenty. (1, 2). The flight of the Syrian army. (3–11). Samaria plentifully supplied. (12–20)."
 weight: 7

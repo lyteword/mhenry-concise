@@ -1,5 +1,5 @@
 ---
-title: "Genesis 38 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Genesis 38"
 linkTitle: "38"
 description: "In this chapter: The profligate conduct of Judah and his family. (1-30)."
 weight: 38

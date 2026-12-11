@@ -1,5 +1,5 @@
 ---
-title: "Exodus 17 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Exodus 17"
 linkTitle: "17"
 description: "In this chapter: The Israelites murmur for water at Rephidim, God sendeth it out of the rock. (1–7). Amalek overcome, The prayers of Moses. (8–16)."
 weight: 17

@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 23"
+linkTitle: "23"
+description: "Proverbs 23 (Matthew Henry Concise): God's restraints of the appetite only say, Do thyself no harm."
 weight: 23
 ---
 

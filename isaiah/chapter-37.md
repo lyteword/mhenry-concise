@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 37 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 37"
 linkTitle: "37"
 description: "In this chapter: Hezekiah receives an answer of peace. (1–7). Sennacherib's letter. (8–19). His fall is prophesied. (20–34). The Assyrian army destroyed, Sennacherib slain. (35–38)."
 weight: 37

@@ -1,5 +1,5 @@
 ---
-title: "Daniel 8 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Daniel 8"
 linkTitle: "8"
 description: "In this chapter: Daniel's vision of the ram and the he-goat. (1-14). The interpretation of it. (15-27)."
 weight: 8

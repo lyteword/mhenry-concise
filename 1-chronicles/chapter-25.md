@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 25 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 25"
 linkTitle: "25"
 description: "In this chapter: The singers and musicians. (1-31)."
 weight: 25

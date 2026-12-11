@@ -1,5 +1,5 @@
 ---
-title: "Ezekiel 26 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ezekiel 26"
 linkTitle: "26"
 description: "In this chapter: A prophecy against Tyre. (1-21)."
 weight: 26

@@ -1,5 +1,5 @@
 ---
-title: "Nehemiah 1 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Nehemiah 1"
 linkTitle: "1"
 description: "In this chapter: Nehemiah's distress for the misery of Jerusalem, His prayer. (1-11)."
 weight: 1

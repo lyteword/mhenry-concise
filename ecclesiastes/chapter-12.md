@@ -1,5 +1,5 @@
 ---
-title: "Ecclesiastes 12 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ecclesiastes 12"
 linkTitle: "12"
 description: "In this chapter: A description of the infirmities of age. (1-7). All is vanity: also a warning of the judgment to come. (8-14)."
 weight: 12

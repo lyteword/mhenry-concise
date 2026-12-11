@@ -1,5 +1,5 @@
 ---
-title: "Job 26 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Job 26"
 linkTitle: "26"
 description: "In this chapter: Job reproves Bildad. (1–4). Job acknowledges the power of God. (5–14)."
 weight: 26

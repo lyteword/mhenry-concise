@@ -1,5 +1,5 @@
 ---
-title: "Numbers 30 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Numbers 30"
 linkTitle: "30"
 description: "In this chapter: Vows to be kept. (1, 2). The cases wherein vows might be released. (3–16)."
 weight: 30

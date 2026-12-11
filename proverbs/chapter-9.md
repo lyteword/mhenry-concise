@@ -1,5 +1,5 @@
 ---
-title: "Proverbs 9 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Proverbs 9"
 linkTitle: "9"
 description: "In this chapter: The invitations of Wisdom. (1–12). The invitations of folly. (13–18)."
 weight: 9

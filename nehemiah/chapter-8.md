@@ -1,5 +1,5 @@
 ---
-title: "Nehemiah 8 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Nehemiah 8"
 linkTitle: "8"
 description: "In this chapter: The reading and expounding the law. (1–8). The people called upon to be joyful. (9–12). The feast of tabernacles, The joy of the people. (13–18)."
 weight: 8

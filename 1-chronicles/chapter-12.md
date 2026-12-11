@@ -1,5 +1,5 @@
 ---
-title: "1 Chronicles 12 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Chronicles 12"
 linkTitle: "12"
 description: "In this chapter: Those who came to David at Ziklag. (1–22). Those who came to Hebron. (23–40)."
 weight: 12

@@ -1,5 +1,5 @@
 ---
-title: "Hosea 12 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Hosea 12"
 linkTitle: "12"
 description: "In this chapter: Judah and Israel reminded of the Divine favours. (1-6). The provocations of Israel. (7-14)."
 weight: 12

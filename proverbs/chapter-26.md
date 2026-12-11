@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 26"
+linkTitle: "26"
+description: "Proverbs 26 (Matthew Henry Concise): Honour is out of season to those unworthy and unfit for it."
 weight: 26
 ---
 

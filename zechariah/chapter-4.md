@@ -1,5 +1,5 @@
 ---
-title: "Zechariah 4 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Zechariah 4"
 linkTitle: "4"
 description: "In this chapter: A vision of a candlestick, with two olive trees. (1–7). Further encouragement. (8–10). An explanation respecting the olive trees. (11–14)."
 weight: 4

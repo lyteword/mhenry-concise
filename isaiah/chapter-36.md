@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 36 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 36"
 linkTitle: "36"
 description: "In this chapter: Rabshakeh's blasphemies. (1-22)."
 weight: 36

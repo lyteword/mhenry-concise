@@ -1,5 +1,5 @@
 ---
-title: "Nehemiah 5 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Nehemiah 5"
 linkTitle: "5"
 description: "In this chapter: The Jews complain of grievances. (1–5). Nehemiah redresses the grievances. (6–13). Nehemiah's forbearance. (14–19)."
 weight: 5

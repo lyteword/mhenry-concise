@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 39 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 39"
 linkTitle: "39"
 description: "In this chapter: Hezekiah shows his treasures to the ambassadors from Babylon, His death. (1-8)."
 weight: 39

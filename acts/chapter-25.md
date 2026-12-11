@@ -1,5 +1,5 @@
 ---
-title: "Acts 25 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Acts 25"
 linkTitle: "25"
 description: "In this chapter: Paul before Festus, he appeals to Caesar. (1–12). Festus confers with Agrippa respecting Paul. (13–27)."
 weight: 25

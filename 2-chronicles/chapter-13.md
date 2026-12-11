@@ -1,5 +1,5 @@
 ---
-title: "2 Chronicles 13 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Chronicles 13"
 linkTitle: "13"
 description: "In this chapter: Abijah overcomes Jeroboam. (1-22)."
 weight: 13

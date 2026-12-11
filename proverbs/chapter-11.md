@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 11"
+linkTitle: "11"
+description: "Proverbs 11 (Matthew Henry Concise): However men may make light of giving short weight or measure, and however common such crimes may be, they are an abomination to the Lord."
 weight: 11
 ---
 

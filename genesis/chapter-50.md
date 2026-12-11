@@ -1,5 +1,5 @@
 ---
-title: "Genesis 50 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Genesis 50"
 linkTitle: "50"
 description: "In this chapter: The mourning for Jacob. (1–6). His funeral. (7–14). Joseph's brethren crave his pardon, He comforts them. (15–21). Joseph's direction concerning his bones, His death. (22–26)."
 weight: 50

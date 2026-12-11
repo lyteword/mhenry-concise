@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 17 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 17"
 linkTitle: "17"
 description: "In this chapter: Syria and Israel threatened. (1-11). The woe of Israel's enemies. (12-14)."
 weight: 17

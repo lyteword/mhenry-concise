@@ -1,5 +1,5 @@
 ---
-title: "Exodus 27 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Exodus 27"
 linkTitle: "27"
 description: "In this chapter: The altar of burnt offerings. (1–8). The court of the tabernacle. (9–19). The oil for the lamps. (20, 21)."
 weight: 27

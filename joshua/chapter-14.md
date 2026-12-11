@@ -1,5 +1,5 @@
 ---
-title: "Joshua 14 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Joshua 14"
 linkTitle: "14"
 description: "In this chapter: The nine tribes and a half to have their inheritance. (1–5). Caleb obtains Hebron. (6–15)."
 weight: 14

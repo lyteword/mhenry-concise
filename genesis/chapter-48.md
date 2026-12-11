@@ -1,5 +1,5 @@
 ---
-title: "Genesis 48 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Genesis 48"
 linkTitle: "48"
 description: "In this chapter: Joseph visits his dying father. (1–7). Jacob blesses Joseph's sons. (8–22)."
 weight: 48
