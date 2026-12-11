@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 27"
+linkTitle: "27"
+description: "Proverbs 27 (Matthew Henry Concise): We know not what a day may bring forth. This does not forbid preparing for to-morrow, but presuming upon to-morrow. We must not put off the great work of..."
 weight: 27
 ---
 

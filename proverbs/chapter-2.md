@@ -1,5 +1,5 @@
 ---
-title: "Proverbs 2 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Proverbs 2"
 linkTitle: "2"
 description: "In this chapter: Promises to those who seek wisdom. (1–9). The advantages of wisdom. (10–22)."
 weight: 2

@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 13"
+linkTitle: "13"
+description: "Proverbs 13 (Matthew Henry Concise): There is great hope of those that reverence their parents. There is little hope of any who will not hear those that deal faithfully with them."
 weight: 13
 ---
 

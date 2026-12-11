@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 25"
+linkTitle: "25"
+description: "Proverbs 25 (Matthew Henry Concise): God needs not search into any thing; nothing can be hid from him. But it is the honour of rulers to search out matters, to bring to light hidden works of..."
 weight: 25
 ---
 

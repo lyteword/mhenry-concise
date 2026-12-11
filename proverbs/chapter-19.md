@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 19"
+linkTitle: "19"
+description: "Proverbs 19 (Matthew Henry Concise): A poor man who fears God, is more honourable and happy, than a man without wisdom and grace, however rich or advanced in rank."
 weight: 19
 ---
 

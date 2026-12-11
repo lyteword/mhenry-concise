@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 28"
+linkTitle: "28"
+description: "Proverbs 28 (Matthew Henry Concise): Sin makes men cowards. Whatever difficulties the righteous meet in the way of duty, they are not daunted."
 weight: 28
 ---
 

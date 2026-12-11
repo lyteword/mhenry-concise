@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 18"
+linkTitle: "18"
+description: "Proverbs 18 (Matthew Henry Concise): If we would get knowledge and grace, we must try all methods of improving ourselves."
 weight: 18
 ---
 

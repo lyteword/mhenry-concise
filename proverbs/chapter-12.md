@@ -1,4 +1,7 @@
 ---
+title: "Proverbs 12"
+linkTitle: "12"
+description: "Proverbs 12 (Matthew Henry Concise): Those who have grace, will delight in the instructions given them. Those that stifle their convictions, are like brutes."
 weight: 12
 ---
 
