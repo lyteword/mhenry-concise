@@ -1,5 +1,5 @@
 ---
-title: "Micah 4 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Micah 4"
 linkTitle: "4"
 description: "In this chapter: The peace of the kingdom of Christ. (1–8). The judgments to come upon Jerusalem, but the final triumph of Israel. (9–13)."
 weight: 4
