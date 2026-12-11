@@ -1,5 +1,5 @@
 ---
-title: "Matthew 25 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Matthew 25"
 linkTitle: "25"
 description: "In this chapter: The parable of the ten virgins. (1–13). The parable of the talents. (14–30). The judgment. (31–46)."
 weight: 25
