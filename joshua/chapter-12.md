@@ -1,5 +1,5 @@
 ---
-title: "Joshua 12 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Joshua 12"
 linkTitle: "12"
 description: "In this chapter: The two kings conquered by Moses. (1–6). The kings whom Joshua smote. (7–24)."
 weight: 12

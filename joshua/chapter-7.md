@@ -1,5 +1,5 @@
 ---
-title: "Joshua 7 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Joshua 7"
 linkTitle: "7"
 description: "In this chapter: The Israelites smitten at Ai. (1–5). Joshua's humiliation and prayer. (6–9). God instructs Joshua what to do. (10–5). Achan is detected, He is destroyed. (16–26)."
 weight: 7
