@@ -1,5 +1,5 @@
 ---
-title: "2 Kings 1 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "2 Kings 1"
 linkTitle: "1"
 description: "In this chapter: The revolt of Moab—Sickness of Ahaziah, king of Israel. (1–8). Fire called from heaven by Elijah—Death of Ahaziah. (9–18)."
 weight: 1
