@@ -1,5 +1,5 @@
 ---
-title: "Acts 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Acts 3"
 linkTitle: "3"
 description: "In this chapter: A lame man healed by Peter and John. (1–11). Peter's address to the Jews. (12–26)."
 weight: 3

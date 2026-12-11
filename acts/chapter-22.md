@@ -1,5 +1,5 @@
 ---
-title: "Acts 22 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Acts 22"
 linkTitle: "22"
 description: "In this chapter: Paul's account of his conversion. (1–11). Paul directed to preach to the Gentiles. (12–21). The rage of the Jews Paul pleads that he is a Roman citizen. (22–30)."
 weight: 22
