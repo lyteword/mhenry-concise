@@ -1,5 +1,5 @@
 ---
-title: "Haggai 1 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Haggai 1"
 linkTitle: "1"
 description: "In this chapter: Haggai reproves the Jews for neglecting the temple. (1–11). He promises God's assistance to them. (12–15)."
 weight: 1
