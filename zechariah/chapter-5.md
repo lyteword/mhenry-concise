@@ -1,5 +1,5 @@
 ---
-title: "Zechariah 5 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Zechariah 5"
 linkTitle: "5"
 description: "In this chapter: The vision of a flying roll. (1–4). The vision of a woman and an ephah. (5–11)."
 weight: 5

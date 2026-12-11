@@ -1,5 +1,5 @@
 ---
-title: "Zechariah 6 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Zechariah 6"
 linkTitle: "6"
 description: "In this chapter: The vision of the chariots. (1–8). Joshua, the high priest, crowned as a type of Christ. (9–15)."
 weight: 6
