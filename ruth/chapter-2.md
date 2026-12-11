@@ -1,5 +1,5 @@
 ---
-title: "Ruth 2 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Ruth 2"
 linkTitle: "2"
 description: "In this chapter: Ruth gleans in the field of Boaz. (1–3). The kindness of Boaz to Ruth. (4–16). Ruth returns to her mother-in-law. (17–23)."
 weight: 2
