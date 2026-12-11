@@ -1,5 +1,5 @@
 ---
-title: "1 Peter 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "1 Peter 3"
 linkTitle: "3"
 description: "In this chapter: The duties of wives and husbands. (1–7). Christians exhorted to agree. (8–13). And encouraged to patience under persecutions for righteousness' sake, considering that Christ suffered patiently. (14–22)."
 weight: 3
