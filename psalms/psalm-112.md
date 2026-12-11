@@ -1,5 +1,5 @@
 ---
-title: "Psalms 112 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Psalms 112"
 linkTitle: "112"
 description: "In this chapter: The blessedness of the righteous. (1-10)."
 weight: 112

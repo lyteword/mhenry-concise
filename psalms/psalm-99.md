@@ -1,5 +1,5 @@
 ---
-title: "Psalms 99 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Psalms 99"
 linkTitle: "99"
 description: "In this chapter: The happy government God's people are under. (1–5). Its happy administration. (6–9)."
 weight: 99

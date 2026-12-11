@@ -1,5 +1,5 @@
 ---
-title: "Psalms 44 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Psalms 44"
 linkTitle: "44"
 description: "In this chapter: A petition for succour and relief.."
 weight: 44
