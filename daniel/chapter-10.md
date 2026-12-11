@@ -1,5 +1,5 @@
 ---
-title: "Daniel 10 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Daniel 10"
 linkTitle: "10"
 description: "In this chapter: Daniel's vision near the river Hiddekel. (1-9). He is to expect a discovery of future events. (10-21)."
 weight: 10

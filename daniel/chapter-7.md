@@ -1,5 +1,5 @@
 ---
-title: "Daniel 7 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Daniel 7"
 linkTitle: "7"
 description: "In this chapter: Daniel's vision of the four beasts. (1-8). and of Christ's kingdom. (9-14). The interpretation. (15-28)."
 weight: 7
