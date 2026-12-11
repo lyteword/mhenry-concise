@@ -1,5 +1,5 @@
 ---
-title: "Nehemiah 7 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Nehemiah 7"
 linkTitle: "7"
 description: "In this chapter: The city committed to Hananiah. (1–4). Register of those that first returned. (5–73)."
 weight: 7

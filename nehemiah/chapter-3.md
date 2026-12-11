@@ -1,5 +1,5 @@
 ---
-title: "Nehemiah 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Nehemiah 3"
 linkTitle: "3"
 description: "In this chapter: The rebuilding the walls of Jerusalem. (1-32)."
 weight: 3

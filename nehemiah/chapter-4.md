@@ -1,5 +1,5 @@
 ---
-title: "Nehemiah 4 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Nehemiah 4"
 linkTitle: "4"
 description: "In this chapter: Opposition of Sanballat and others. (1–6). The designs of the adversaries. (7–15). Nehemiah's precautions. (16–23)."
 weight: 4
