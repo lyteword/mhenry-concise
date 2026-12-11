@@ -1,5 +1,5 @@
 ---
-title: "Judges 17 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Judges 17"
 linkTitle: "17"
 description: "In this chapter: The beginning of idolatry in Israel, Micah and his mother. (1–6). Micah hires a Levite to be his priest. (7–13)."
 weight: 17

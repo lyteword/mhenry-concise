@@ -1,5 +1,5 @@
 ---
-title: "Judges 19 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Judges 19"
 linkTitle: "19"
 description: "In this chapter: The wickedness of the men of Gibeah. (1-30)."
 weight: 19
