@@ -1,5 +1,5 @@
 ---
-title: "Lamentations 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Lamentations 3"
 linkTitle: "3"
 description: "In this chapter: The faithful lament their calamities, and hope in God's mercies. (1-41)."
 weight: 3

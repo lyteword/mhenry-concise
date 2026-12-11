@@ -1,5 +1,5 @@
 ---
-title: "Lamentations 5 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Lamentations 5"
 linkTitle: "5"
 description: "In this chapter: The Jewish nation supplicating the Divine favour. (1-22)."
 weight: 5
