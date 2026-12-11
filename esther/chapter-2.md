@@ -1,5 +1,5 @@
 ---
-title: "Esther 2 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Esther 2"
 linkTitle: "2"
 description: "In this chapter: Esther chosen queen. (1–20). Mordecai discovers a plot against the king. (21–23)."
 weight: 2

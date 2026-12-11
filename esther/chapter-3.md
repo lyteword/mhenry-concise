@@ -1,5 +1,5 @@
 ---
-title: "Esther 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Esther 3"
 linkTitle: "3"
 description: "In this chapter: Haman seeks to destroy the Jews. (1–6). He obtains a decree against the Jews. (7–15)."
 weight: 3
