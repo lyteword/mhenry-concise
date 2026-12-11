@@ -1,5 +1,5 @@
 ---
-title: "Zephaniah 2 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Zephaniah 2"
 linkTitle: "2"
 description: "In this chapter: An exhortation to repentance. (1–3). Judgments upon other nations. (4–15)."
 weight: 2

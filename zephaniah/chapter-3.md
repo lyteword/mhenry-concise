@@ -1,5 +1,5 @@
 ---
-title: "Zephaniah 3 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Zephaniah 3"
 linkTitle: "3"
 description: "In this chapter: Further reproofs for sin. (1–7). Encouragement to look for mercy. (8–13). Promises of future favour and prosperity. (14–20)."
 weight: 3
