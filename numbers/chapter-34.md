@@ -1,5 +1,5 @@
 ---
-title: "Numbers 34 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Numbers 34"
 linkTitle: "34"
 description: "In this chapter: The bounds of the promised land. (1–15). Those appointed to divide the land. (16–29)."
 weight: 34

@@ -1,5 +1,5 @@
 ---
-title: "Numbers 17 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Numbers 17"
 linkTitle: "17"
 description: "In this chapter: Twelve rods laid up before the Lord. (1–7). Aaron's rod buds, and is kept for a memorial. (8–13)."
 weight: 17

@@ -1,5 +1,5 @@
 ---
-title: "Numbers 9 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Numbers 9"
 linkTitle: "9"
 description: "In this chapter: Of the Passover. (1–14). The removals of the Israelites. (15–23)."
 weight: 9
