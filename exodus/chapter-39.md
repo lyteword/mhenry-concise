@@ -1,5 +1,5 @@
 ---
-title: "Exodus 39 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Exodus 39"
 linkTitle: "39"
 description: "In this chapter: The priests' garments. (1–31). The tabernacle completed. (32–43)."
 weight: 39

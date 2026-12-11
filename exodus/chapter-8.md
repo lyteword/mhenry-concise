@@ -1,5 +1,5 @@
 ---
-title: "Exodus 8 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Exodus 8"
 linkTitle: "8"
 description: "In this chapter: The plague of frogs. (1–15). The plague of lice. (16–19). The plague of flies. (20–32)."
 weight: 8

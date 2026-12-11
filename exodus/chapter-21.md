@@ -1,5 +1,5 @@
 ---
-title: "Exodus 21 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Exodus 21"
 linkTitle: "21"
 description: "In this chapter: Laws respecting servants. (1–11). Judicial laws. (12–21). Judicial laws. (22–36)."
 weight: 21

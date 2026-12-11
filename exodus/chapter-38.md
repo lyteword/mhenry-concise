@@ -1,5 +1,5 @@
 ---
-title: "Exodus 38 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Exodus 38"
 linkTitle: "38"
 description: "In this chapter: The brazen altar and laver. (1–8). The court. (9–20). The offerings of the people. (21–31)."
 weight: 38
