@@ -1,5 +1,5 @@
 ---
-title: "Job 6 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Job 6"
 linkTitle: "6"
 description: "In this chapter: Job justifies his complaints. (1–7). He wishes for death. (8–13). Job reproves his friends as unkind. (14–30)."
 weight: 6

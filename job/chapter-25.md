@@ -1,5 +1,5 @@
 ---
-title: "Job 25 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Job 25"
 linkTitle: "25"
 description: "In this chapter: Bildad shows that man cannot be justified before God. (1-6)."
 weight: 25

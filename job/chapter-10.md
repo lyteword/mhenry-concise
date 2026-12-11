@@ -1,5 +1,5 @@
 ---
-title: "Job 10 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Job 10"
 linkTitle: "10"
 description: "In this chapter: Job complains of his hardships. (1–7). He pleads with God as his Maker. (8–13). He complains of God's severity. (14–22)."
 weight: 10

@@ -1,5 +1,5 @@
 ---
-title: "Job 39 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Job 39"
 linkTitle: "39"
 description: "In this chapter: God inquires of Job concerning several animals. (1-30)."
 weight: 39

@@ -1,5 +1,5 @@
 ---
-title: "Job 41 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Job 41"
 linkTitle: "41"
 description: "In this chapter: Concerning Leviathan. (1-34)."
 weight: 41

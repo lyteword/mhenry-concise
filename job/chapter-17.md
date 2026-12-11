@@ -1,5 +1,5 @@
 ---
-title: "Job 17 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Job 17"
 linkTitle: "17"
 description: "In this chapter: Job appeals from man to God. (1–9). His hope is not in life, but in death. (10–16)."
 weight: 17

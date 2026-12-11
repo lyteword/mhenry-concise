@@ -1,5 +1,5 @@
 ---
-title: "Job 42 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Job 42"
 linkTitle: "42"
 description: "In this chapter: Job humbly submits unto God. (1–6). Job intercedes for his friends. (7–9). His renewed prosperity. (10–17)."
 weight: 42
