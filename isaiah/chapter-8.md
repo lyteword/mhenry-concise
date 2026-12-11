@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 8 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 8"
 linkTitle: "8"
 description: "In this chapter: Exhortations and warnings. (1-8). Comfort for those who fear God. (9-16). Afflictions to idolaters. (17-22)."
 weight: 8

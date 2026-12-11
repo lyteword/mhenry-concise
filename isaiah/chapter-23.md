@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 23 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 23"
 linkTitle: "23"
 description: "In this chapter: The overthrow of Tyre. (1-14). It is established again. (15-18)."
 weight: 23

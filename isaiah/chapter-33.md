@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 33 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 33"
 linkTitle: "33"
 description: "In this chapter: God's judgments against the enemies of his church. (1-14). The happiness of his people. (15-24)."
 weight: 33

@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 52 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 52"
 linkTitle: "52"
 description: "In this chapter: The welcome news of Christ's kingdom. (1-12). The humiliation of the Messiah. (13-15)."
 weight: 52

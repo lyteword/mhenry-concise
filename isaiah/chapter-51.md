@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 51 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 51"
 linkTitle: "51"
 description: "In this chapter: Exhortations to trust the Messiah. (1-3). The power of God, and the weakness of man. (4-8). Christ defends his people. (9-16). Their afflictions and deliverances. (17-23)."
 weight: 51

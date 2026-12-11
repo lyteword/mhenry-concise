@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 27 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 27"
 linkTitle: "27"
 description: "In this chapter: God's care over his people. (1-5). A promise of their recall to Divine favour. (6-13)."
 weight: 27

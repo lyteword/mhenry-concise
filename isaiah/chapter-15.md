@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 15 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 15"
 linkTitle: "15"
 description: "In this chapter: The Divine judgments about to come upon the Moabites. (1-9)."
 weight: 15

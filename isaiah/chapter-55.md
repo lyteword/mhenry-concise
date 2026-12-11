@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 55 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 55"
 linkTitle: "55"
 description: "In this chapter: An invitation to receive freely the blessings of the Saviour. (1-5). Gracious offers of pardon and peace. (6-13)."
 weight: 55

@@ -1,5 +1,5 @@
 ---
-title: "Isaiah 14 | Read the Matthew Henry Concise Bible Commentary Online"
+title: "Isaiah 14"
 linkTitle: "14"
 description: "In this chapter: The destruction of Babylon, and the death of its proud monarch. (1-23). Assurance of the destruction of Assyria. (24-27). The destruction of the Philistines. (28-32)."
 weight: 14
