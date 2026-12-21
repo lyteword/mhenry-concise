@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this digital edition, please cite both the repository and the underlying historical work using these metadata."
+type: dataset
+title: "Matthew Henry's Concise Commentary on the Whole Bible (Digital Edition)"
+authors:
+  - name: "LyteWord"
+date-released: "2026-12-21"
+repository-code: "https://github.com/lyteword/mhenry-concise"
+url: "https://github.com/lyteword/mhenry-concise"
+license: CC0-1.0
+keywords:
+  - bible-commentary
+  - matthew-henry
+  - concise-commentary
+  - markdown
+  - public-domain
+references:
+  - type: book
+    title: "Matthew Henry's Concise Commentary on the Whole Bible"
+    authors:
+      - family-names: "Henry"
+        given-names: "Matthew"
+    editors:
+      - family-names: "Stokes"
+        given-names: "George"
+    year: 1838
+    publisher:
+      name: "The Religious Tract Society"
+      city: "London"
+    notes: "Originally published as Short Comments on Every Chapter of the Holy Bible (London: Religious Tract Society, 1838; Google Books Fl8EAAAAQAAJ), condensed from A Commentary upon the Holy Bible, from Henry and Scott (1831-1835), abridged from Matthew Henry's Exposition of the Old and New Testament (1706-1721). CCEL LCCN BS490 .H5."
+  - type: data
+    title: "Matthew Henry's Concise Commentary on the Bible"
+    authors:
+      - family-names: "Henry"
+        given-names: "Matthew"
+    publisher:
+      name: "Christian Classics Ethereal Library"
+      city: "Grand Rapids"
+    url: "https://www.ccel.org/ccel/henry/mhcc.html"
